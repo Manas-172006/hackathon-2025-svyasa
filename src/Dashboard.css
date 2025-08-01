@@ -1,0 +1,242 @@
+/* General Dashboard Styling */
+.dashboard {
+  position: relative;
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+}
+
+.dashboard h1 {
+    font-size: 2.8rem;
+    color: var(--text-light);
+    margin-bottom: 0.5rem;
+}
+
+.dashboard > p {
+    color: var(--text-secondary-light);
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+.camera-icon-container {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  font-size: 2.5rem;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  z-index: 100;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.camera-icon-container:hover {
+  transform: scale(1.1);
+}
+
+/* Eco Score Section */
+.eco-score {
+  margin: 2rem auto;
+  padding: 2rem;
+
+  background: var(--card-bg-light);
+  border-radius: 20px;
+  box-shadow: var(--shadow-light);
+  text-align: center;
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.eco-score h3 {
+  font-size: 1.5rem;
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+}
+
+.eco-score .score-display {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.progress-bar-container {
+    width: 100%;
+    background-color: var(--border-light);
+    border-radius: 10px;
+    margin-top: 1rem;
+    height: 20px;
+    overflow: hidden;
+}
+
+@keyframes gradient-animation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.progress-bar {
+    height: 100%;
+    background: var(--primary-gradient-light);
+    background-size: 400% 400%;
+    border-radius: 10px;
+    transition: width 0.5s ease-in-out;
+    animation: gradient-animation 15s ease infinite;
+}
+
+.add-habit-container {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: var(--form-bg-light);
+  border-radius: 15px;
+  box-shadow: var(--shadow-light);
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.add-habit-container form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.add-habit-container input {
+  flex-grow: 1;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-right: 1rem;
+  background-color: var(--input-bg-light);
+  color: var(--text-light);
+}
+
+.add-habit-container button {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  background-color: var(--primary-color);
+  color: var(--button-text-light);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.add-habit-container button:hover {
+  background-color: var(--primary-hover-color);
+}
+
+.habits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.habit-card {
+  position: relative;
+  border: 2px solid transparent;
+  border-radius: 15px;
+  padding: 1.5rem;
+  background-color: var(--card-bg-light);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s, background-color 0.3s;
+  display: flex;
+  align-items: center;
+  box-shadow: var(--shadow-light);
+}
+
+.habit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover-light);
+}
+
+.habit-card.selected {
+  border-color: var(--primary-color);
+  box-shadow: 0 8px 20px var(--primary-shadow-light);
+}
+
+.habit-card.selected::after {
+  content: '✔';
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  color: var(--primary-color);
+}
+
+.habit-card.checked {
+  background-color: #e0f7fa;
+  border-left: 5px solid #00bcd4;
+}
+
+.habit-card input {
+  display: none; /* Hide the default checkbox */
+}
+
+.habit-emoji {
+    font-size: 2rem;
+    margin-right: 1rem;
+}
+
+.habit-text strong {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 1.1rem;
+  color: var(--text-light);
+}
+
+.habit-text p {
+    color: var(--text-secondary-light);
+    margin: 0;
+}
+
+.habit-progress-container {
+    margin-top: 3rem;
+    padding: 2rem;
+    background-color: var(--card-bg-light);
+    border-radius: 20px;
+    box-shadow: var(--shadow-light);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.habit-progress-container h2 {
+    font-size: 1.8rem;
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .add-habit-container input {
+    color: white;
+    background-color: black;
+    border: 1px solid #444;
+  }
+}
+
+.camera-icon-container {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  z-index: 100;
+  background-color: #fff;
+  border-radius: 50%;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.camera-icon-container:hover {
+  transform: scale(1.1);
+}

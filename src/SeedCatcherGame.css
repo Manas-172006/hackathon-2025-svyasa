@@ -1,0 +1,86 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  color: black;
+}
+
+.game-header {
+  width: 800px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.game-stats {
+  font-size: 1.2rem;
+}
+
+.game-stats span {
+  margin-left: 2rem;
+}
+
+.game-area {
+  position: relative;
+  background-color: #1a1a1a;
+  border: 3px solid #4caf50;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.catcher {
+  position: absolute;
+  bottom: 10px;
+  width: 100px;
+  height: 40px;
+  background-color: #8B4513; /* SaddleBrown */
+  border: 2px solid #D2691E; /* Chocolate */
+  border-radius: 10px 10px 0 0;
+}
+
+.seed {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #32CD32; /* LimeGreen */
+  border-radius: 50%;
+}
+
+.game-over-modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 2rem 3rem;
+  border-radius: 15px;
+  text-align: center;
+  border: 2px solid #fff;
+}
+
+.game-over-modal h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.game-over-modal p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.game-over-modal button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  transition: background-color 0.3s;
+}
+
+.game-over-modal button:hover {
+  background-color: #45a049;
+}

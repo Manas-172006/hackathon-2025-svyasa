@@ -1,0 +1,54 @@
+:root {
+  --background-light: linear-gradient(to right, #e9f5e9, #f0f8f0);
+  --background-dark: linear-gradient(to right, #2c3e50, #466368);
+  --text-light: #333;
+  --text-dark: #ecf0f1;
+  --header-bg-light: #fff;
+  --header-bg-dark: #34495e;
+  --footer-bg-light: #f8f9fa;
+  --footer-bg-dark: #2c3e50;
+  --card-bg-light: #fff;
+  --card-bg-dark: #34495e;
+  --button-bg-light: #4CAF50;
+  --button-bg-dark: #27ae60;
+  --button-text-light: #fff;
+  --button-text-dark: #fff;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--background-light);
+  color: var(--text-light);
+  margin: 0;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body[data-theme='dark'] {
+  --background-light: var(--background-dark);
+  --text-light: var(--text-dark);
+  --header-bg-light: var(--header-bg-dark);
+  --footer-bg-light: var(--footer-bg-dark);
+  --card-bg-light: var(--card-bg-dark);
+  --button-bg-light: var(--button-bg-dark);
+  --button-text-light: var(--button-text-dark);
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.page-container {
+  flex: 1;
+  padding: 2rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.page-container.full-width {
+  max-width: none;
+  margin: 0;
+}

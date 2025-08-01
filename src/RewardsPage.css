@@ -1,0 +1,76 @@
+.rewards-page-container {
+  padding: 2rem;
+  max-width: 900px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  .rewards-page-container h1,
+  .rewards-page-container p {
+    color: white;
+  }
+}
+
+.rewards-page-container h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+}
+
+.rewards-page-container p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+.rewards-list {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.reward-alert {
+  padding: 1.5rem;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border: 2px solid transparent;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.reward-alert:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.reward-emoji {
+  font-size: 2.5rem;
+  margin-right: 1.5rem;
+}
+
+.reward-text strong {
+  font-size: 1.2rem;
+  display: block;
+}
+
+.reward-alert.bronze {
+  background-color: #fbe9e7;
+  border-color: #d84315;
+  color: #d84315;
+}
+
+.reward-alert.silver {
+  background-color: #eceff1;
+  border-color: #607d8b;
+  color: #607d8b;
+}
+
+.reward-alert.gold {
+  background-color: #fffde7;
+  border-color: #fbc02d;
+  color: #fbc02d;
+}

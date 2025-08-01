@@ -1,0 +1,76 @@
+/* Footer Styling */
+.app-footer {
+    background: var(--footer-bg-light);
+    padding: 50px 20px;
+    color: var(--text-light);
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: left;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-section {
+    margin: 20px;
+    min-width: 200px;
+}
+
+.footer-section h4 {
+    margin-bottom: 20px;
+    color: var(--text-light);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li a {
+    color: var(--text-light);
+    opacity: 0.8;
+    text-decoration: none;
+    margin-bottom: 12px;
+    display: inline-block;
+    transition: color 0.3s, transform 0.2s, opacity 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: var(--text-light);
+    opacity: 1;
+    transform: translateX(5px);
+}
+
+.footer-section p {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    color: var(--text-light);
+    opacity: 0.8;
+    text-decoration: none;
+    transition: color 0.3s, opacity 0.3s;
+}
+
+.footer-section a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--text-light);
+    opacity: 0.5;
+    text-align: center;
+}

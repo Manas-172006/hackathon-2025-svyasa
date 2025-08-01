@@ -1,0 +1,189 @@
+.login-page-container {
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+    position: relative;
+    display: flex;
+    align-items: stretch; /* Make columns equal height */
+    justify-content: center;
+    min-height: calc(100vh - 70px); /* Adjust for header height */
+    width: 100%;
+    background-image: url('AdobeStock_711854015_Preview.jpeg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.login-page-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.login-form-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background-color: transparent; /* Make it see-through */
+    z-index: 2;
+}
+
+.login-form {
+    background: var(--form-bg-light);
+    border-radius: 12px;
+    box-shadow: var(--shadow-light);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid var(--border-light);
+    width: 100%;
+    max-width: 420px;
+    padding: 2.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s, border-color 0.3s;
+}
+
+.login-form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.45);
+}
+
+.login-form h2 {
+    margin-bottom: 1rem;
+    color: var(--text-light);
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.login-form p {
+    margin-bottom: 2rem;
+    color: var(--text-secondary-light);
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: var(--text-light);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 0.85rem;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    box-sizing: border-box;
+    background-color: var(--input-bg-light);
+    color: var(--text-light);
+    transition: border-color 0.3s, box-shadow 0.3s, background-color 0.3s, color 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px var(--primary-shadow-light);
+}
+
+.login-form button {
+    width: 100%;
+    padding: 0.85rem;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: var(--button-text-light);
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s;
+}
+
+.login-form button:hover {
+    background-color: var(--primary-hover-color);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.signup-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+.signup-link a {
+  color: var(--button-bg-light);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+.login-info-panel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 3rem;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    z-index: 2;
+}
+
+.login-info-panel h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.login-info-panel p {
+    font-size: 1.2rem;
+    max-width: 400px;
+}
+
+.login-info-panel img {
+    max-width: 80%;
+    max-height: 300px;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.login-info-panel h3 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #2e7d32;
+}
+
+.login-info-panel p {
+    font-size: 1.1rem;
+    max-width: 400px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Dark Mode Styles */
+@media (prefers-color-scheme: dark) {
+  .input-group input {
+    color: white;
+    background-color: black;
+    border: 1px solid #555;
+  }
+}
+
+.dark .input-group label {
+  color: #fff;
+}
